@@ -1,0 +1,14 @@
+# Cloudflare Pages headers config (Story 5.8 AC #6).
+# https://developers.cloudflare.com/pages/configuration/headers/
+#
+# Applied to every path served from this static-site bundle. Operators
+# can purge the CDN cache via the Cloudflare dashboard after a content
+# update; with max-age=3600 a stale page persists for at most 1 hour
+# without an explicit purge.
+
+/*
+  Cache-Control: public, max-age=3600
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
